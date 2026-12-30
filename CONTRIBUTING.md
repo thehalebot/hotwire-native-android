@@ -14,6 +14,11 @@ To run the test suite:
 1. Open the directory in Terminal
 1. Run the `./gradlew testRelease` command
 
+To scan the git history for secrets:
+
+1. Open the directory in Terminal
+1. Run the `./gradlew scanSecrets` command
+
 ## Sending a Pull Request
 
 The core team is monitoring for pull requests. We will review your pull request and either merge it, request changes to it, or close it with an explanation.
